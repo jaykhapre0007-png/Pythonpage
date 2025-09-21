@@ -4,4 +4,5 @@ st.title("Interactive Streamlit App")
 name= st.text_input("Enter your name:")
 
 if st.button("Submit"):
-  st.write(f"Hello,(name): Welcome to streamlit")
+  st.write(f"Hello,{name}: Welcome to streamlit")
+
